@@ -1,0 +1,33 @@
+{
+ "n": 6008,
+ "name": "Urban Transport Chronicler",
+ "function": "Diary of trips across the city",
+ "palette": "#ff70a6",
+ "layout": "field",
+ "port": 60080,
+ "defaults": [
+  66.0,
+  16.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  49.5,
+  7.07,
+  37.5,
+  25.0
+ ],
+ "inputs": [
+  "City events to record (trips and lines)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"22\" width=\"72\" height=\"52\" rx=\"12\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\"/><path d=\"M24 50 h72 M40 92 l10-18 M80 92 L70 74\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"62\" r=\"4\" fill=\"#ff70a6\"/><circle cx=\"78\" cy=\"62\" r=\"4\" fill=\"#ff70a6\"/></svg>"
+}
